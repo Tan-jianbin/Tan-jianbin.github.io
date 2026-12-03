@@ -160,7 +160,7 @@
       
       <div class="pub-row">
         <span class="proj-pub-title">
-          <a href="https://arxiv.org/abs/2508.13831">Smooth Flow Matching for Synthesizing Functional Data</a>
+          <a href="https://projecteuclid.org/journals/annals-of-statistics/volume-54/issue-6/Smooth-flow-matching-for-synthesizing-functional-data/10.1214/26-AOS2661.short">Smooth Flow Matching for Synthesizing Functional Data</a>
         </span>
         <span class="pub-badge">AOS</span>
       </div>
@@ -372,7 +372,7 @@
       
       <div class="pub-row">
         <span class="proj-pub-title">
-          <a href="https://arxiv.org/abs/2508.13831">Smooth Flow Matching for Synthesizing Functional Data</a>
+          <a href="https://projecteuclid.org/journals/annals-of-statistics/volume-54/issue-6/Smooth-flow-matching-for-synthesizing-functional-data/10.1214/26-AOS2661.short">Smooth Flow Matching for Synthesizing Functional Data</a>
         </span>
         <span class="pub-badge">AOS</span>
       </div>
