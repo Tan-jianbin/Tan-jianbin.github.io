@@ -351,11 +351,11 @@
 
   <div class="project-summary">
   <p>
-    From a methodological perspective, my research centers on developing flexible, theoretically grounded, and structure-aware methods tailored to functional, longitudinal, and dynamic data, as well as other data with temporal or spatial structure.
+    From a methodological perspective, my research centers on developing theoretically grounded and structure-aware methods tailored to functional, longitudinal, and dynamic data, as well as other complex data with temporal or spatial structure.
   </p>
 
   <p>
-    I focus on leveraging statistical principles and  mathematical structures intrinsic to complex data to uncover dependence patterns, causal relationships, and latent mechanisms, particularly when the data are noisy, dependent, incompletely observed, or high-dimensional. 
+    I focus on leveraging statistical/mathematical principles intrinsic to complex data to uncover dependence patterns, causal relationships, and latent mechanisms, particularly when the data are noisy, dependent, or incompletely observed. 
     My contributions span dimension reduction, generative modeling, association discovery, causal inference, operator learning, and differential-equation-based learning.
   </p>
 </div>
